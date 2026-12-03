@@ -28,7 +28,7 @@ FILE_FILTER = "Structure files (*.cif *.xyz);;CIF files (*.cif);;XYZ files (*.xy
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("vanVleck — Spin-Crossover Structure Viewer")
+        self.setWindowTitle("vanVlecktor — Spin-Crossover Structure Viewer")
         self.resize(1300, 820)
         self.setAcceptDrops(True)
 
@@ -320,9 +320,9 @@ class MainWindow(QMainWindow):
                 k += 1
         self.combo_data.blockSignals(False)
         n = len(self.files)
-        self.setWindowTitle("vanVleck" if n == 0 else
-                            f"vanVleck — {os.path.basename(self.files[0]['path'])}" if n == 1 else
-                            f"vanVleck — {n} files")
+        self.setWindowTitle("vanVlecktor" if n == 0 else
+                            f"vanVlecktor — {os.path.basename(self.files[0]['path'])}" if n == 1 else
+                            f"vanVlecktor — {n} files")
         self.btn_remove_file.setEnabled(n > 0)
 
     def _nav_item_for_index(self, idx: int):

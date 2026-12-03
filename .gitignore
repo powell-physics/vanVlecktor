@@ -5,7 +5,7 @@ __pycache__/
 .venv/
 venv/
 
-# PyInstaller build output (attach vanVleck.exe to a GitHub Release instead)
+# PyInstaller build output (attach vanVlecktor.exe to a GitHub Release instead)
 build/
 dist/
 *.spec

@@ -2,7 +2,7 @@
 
 `synthetic_FeN6.xyz` contains 19 frames. Each frame is an FeN6 sphere with a random distortion that
 has exactly one of the 19 standard point groups (named in the frame's comment line), in a random
-orientation. Open it in vanVleck and click the Fe atom of each frame to see the assigned point
+orientation. Open it in vanVlecktor and click the Fe atom of each frame to see the assigned point
 group, the standard frame and the pattern of zero / non-zero Q values. The same file is used by the
 tests in `tests/`.
 

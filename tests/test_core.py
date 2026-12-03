@@ -1,4 +1,4 @@
-"""Regression tests for vanVleck.
+"""Regression tests for vanVlecktor.
 
 Run with   python -m pytest tests      (or simply   python tests/test_core.py)
 Only numpy is needed; the GUI is not imported.

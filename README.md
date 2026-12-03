@@ -1,8 +1,8 @@
-# vanVleck
+# vanVlecktor
 
 **Point-group symmetry and van Vleck coordinates of pseudo-octahedral ML₆ complexes from crystal structures.**
 
-vanVleck is a desktop program (Python + PySide6) for spin-crossover and other pseudo-octahedral
+vanVlecktor is a desktop program (Python + PySide6) for spin-crossover and other pseudo-octahedral
 coordination compounds. It reads CIF and XYZ files, lets you click a complex, determines the
 point group of its inner coordination sphere (the metal and its six donor atoms), places that
 sphere in a symmetry-adapted standard frame, and computes the 15 van Vleck coordinates Q₁–Q₁₅
@@ -33,20 +33,20 @@ together with the distortion parameters commonly used in experimental studies.
 
 ## Installation
 
-**Windows executable.** Download `vanVleck.exe` from the
-[Releases](https://github.com/ShuangYuan1996/vanVleck/releases) page and double-click it.
+**Windows executable.** Download `vanVlecktor.exe` from the
+[Releases](https://github.com/ShuangYuan1996/vanVlecktor/releases) page and double-click it.
 No Python installation is needed.
 
 **From source** (Windows, macOS, Linux; Python ≥ 3.10):
 
 ```bash
-git clone https://github.com/ShuangYuan1996/vanVleck.git
-cd vanVleck
+git clone https://github.com/ShuangYuan1996/vanVlecktor.git
+cd vanVlecktor
 pip install -r requirements.txt
 python main.py                       # or: python main.py file1.cif file2.xyz
 ```
 
-On Windows, `run.bat` starts the program from source and `build_exe.bat` builds `vanVleck.exe`
+On Windows, `run.bat` starts the program from source and `build_exe.bat` builds `vanVlecktor.exe`
 with PyInstaller.
 
 ## Quick start
@@ -145,7 +145,7 @@ example file, and random distortions of every standard subgroup in random orient
 
 ## Citing
 
-If you use vanVleck in published work, please cite the software (see `CITATION.cff`; the DOI of each
+If you use vanVlecktor in published work, please cite the software (see `CITATION.cff`; the DOI of each
 release is on Zenodo) and the accompanying article:
 
 > S. Yuan, N. Natt and B. J. Powell, *in preparation*.
@@ -163,7 +163,7 @@ The University of Queensland, Australia.
 
 ## AI-assistance statement
 
-The core algorithms of vanVleck (the classification of the inner coordination sphere into the
+The core algorithms of vanVlecktor (the classification of the inner coordination sphere into the
 point groups, the symmetry-adapted standard frames, the definitions of the van Vleck coordinates
 and the symmetry relations between them) were developed by the authors and will be described in
 a forthcoming paper (S. Yuan, N. Natt and B. J. Powell, *in preparation*; see [Citing](#citing)).
@@ -174,5 +174,5 @@ data, and take full responsibility for the program and its results.
 
 ## License
 
-Copyright © 2026 The University of Queensland. vanVleck is released under the
+Copyright © 2026 The University of Queensland. vanVlecktor is released under the
 [MIT License](LICENSE).

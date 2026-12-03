@@ -1,4 +1,4 @@
-"""vanVleck entry point: python main.py [file1.cif file2.xyz ...]"""
+"""vanVlecktor entry point: python main.py [file1.cif file2.xyz ...]"""
 import sys
 
 from PySide6.QtGui import QFont
@@ -9,7 +9,7 @@ from sco.gui.main_window import MainWindow
 
 def main():
     app = QApplication(sys.argv)
-    app.setApplicationName("vanVleck")
+    app.setApplicationName("vanVlecktor")
     app.setFont(QFont("Segoe UI", 9))
     win = MainWindow()
     win.show()
