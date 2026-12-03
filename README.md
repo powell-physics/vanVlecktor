@@ -34,13 +34,13 @@ together with the distortion parameters commonly used in experimental studies.
 ## Installation
 
 **Windows executable.** Download `vanVlecktor.exe` from the
-[Releases](https://github.com/ShuangYuan1996/vanVlecktor/releases) page and double-click it.
+[Releases](https://github.com/powell-physics/vanVlecktor/releases) page and double-click it.
 No Python installation is needed.
 
 **From source** (Windows, macOS, Linux; Python ≥ 3.10):
 
 ```bash
-git clone https://github.com/ShuangYuan1996/vanVlecktor.git
+git clone https://github.com/powell-physics/vanVlecktor.git
 cd vanVlecktor
 pip install -r requirements.txt
 python main.py                       # or: python main.py file1.cif file2.xyz

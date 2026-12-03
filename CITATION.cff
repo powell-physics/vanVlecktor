@@ -13,9 +13,9 @@ authors:
     given-names: Benjamin J.
     affiliation: "School of Mathematics and Physics, The University of Queensland"
 version: 1.0.0
-date-released: 2026-11-23
+date-released: 2026-12-03
 license: MIT
-repository-code: "https://github.com/ShuangYuan1996/vanVlecktor"
+repository-code: "https://github.com/powell-physics/vanVlecktor"
 keywords:
   - spin crossover
   - coordination chemistry

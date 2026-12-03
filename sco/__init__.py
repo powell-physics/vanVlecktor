@@ -2,4 +2,4 @@
 
 __app_name__ = "vanVlecktor"
 __version__ = "1.0.0"
-__url__ = "https://github.com/ShuangYuan1996/vanVlecktor"
+__url__ = "https://github.com/powell-physics/vanVlecktor"
