@@ -1,5 +1,7 @@
 # vanVlecktor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24783189.svg)](https://doi.org/10.5281/zenodo.24783189)
+
 **Point-group symmetry and van Vleck coordinates of pseudo-octahedral ML₆ complexes from crystal structures.**
 
 vanVlecktor is a desktop program (Python + PySide6) for spin-crossover and other pseudo-octahedral
@@ -145,8 +147,10 @@ example file, and random distortions of every standard subgroup in random orient
 
 ## Citing
 
-If you use vanVlecktor in published work, please cite the software (see `CITATION.cff`; the DOI of each
-release is on Zenodo) and the accompanying article:
+If you use vanVlecktor in published work, please cite the software and the accompanying article:
+
+> S. Yuan, N. Natt and B. J. Powell, vanVlecktor: point-group symmetry and van Vleck coordinates of
+> pseudo-octahedral complexes, version 1.0.0, Zenodo (2026). DOI: https://doi.org/10.5281/zenodo.24783189.
 
 > S. Yuan, N. Natt and B. J. Powell, ChemRxiv (2026). DOI: https://doi.org/10.26434/chemrxiv.15013343/v1.
 

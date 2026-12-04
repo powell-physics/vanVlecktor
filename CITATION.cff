@@ -26,8 +26,7 @@ keywords:
   - van Vleck coordinates
   - octahedral distortion
   - crystallography
-# After the first GitHub release has been archived on Zenodo, add:
-# doi: 10.5281/zenodo.XXXXXXX
+doi: "10.5281/zenodo.24783189"
 references:
   - type: article
     title: "Resolving the paradox between Jahn-Teller effect and Landau theory of phase transitions in octahedral d6 spin crossover materials"
