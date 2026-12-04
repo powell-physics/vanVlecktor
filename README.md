@@ -148,7 +148,7 @@ example file, and random distortions of every standard subgroup in random orient
 If you use vanVlecktor in published work, please cite the software (see `CITATION.cff`; the DOI of each
 release is on Zenodo) and the accompanying article:
 
-> S. Yuan, N. Natt and B. J. Powell, *in preparation*.
+> S. Yuan, N. Natt and B. J. Powell, ChemRxiv (2026). DOI: https://doi.org/10.26434/chemrxiv.15013343/v1.
 
 ## References
 
@@ -165,8 +165,9 @@ The University of Queensland, Australia.
 
 The core algorithms of vanVlecktor (the classification of the inner coordination sphere into the
 point groups, the symmetry-adapted standard frames, the definitions of the van Vleck coordinates
-and the symmetry relations between them) were developed by the authors and will be described in
-a forthcoming paper (S. Yuan, N. Natt and B. J. Powell, *in preparation*; see [Citing](#citing)).
+and the symmetry relations between them) were developed by the authors and are described in
+the accompanying preprint (S. Yuan, N. Natt and B. J. Powell, ChemRxiv, 2026,
+https://doi.org/10.26434/chemrxiv.15013343/v1; see [Citing](#citing)).
 The graphical user interface, the implementation of these algorithms in code, the tests and the
 documentation were written by Claude, an AI model developed by Anthropic, under the direction of
 the authors. The authors checked the results against independent calculations and published

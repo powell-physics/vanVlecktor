@@ -6,12 +6,15 @@ authors:
   - family-names: Yuan
     given-names: Shuang
     affiliation: "School of Mathematics and Physics, The University of Queensland"
+    orcid: "https://orcid.org/0000-0002-3147-4263"
   - family-names: Natt
     given-names: Nadeem
     affiliation: "School of Mathematics and Physics, The University of Queensland"
+    orcid: "https://orcid.org/0000-0001-8827-8362"
   - family-names: Powell
     given-names: Benjamin J.
     affiliation: "School of Mathematics and Physics, The University of Queensland"
+    orcid: "https://orcid.org/0000-0002-5161-1317"
 version: 1.0.0
 date-released: 2026-12-03
 license: MIT
@@ -25,3 +28,20 @@ keywords:
   - crystallography
 # After the first GitHub release has been archived on Zenodo, add:
 # doi: 10.5281/zenodo.XXXXXXX
+references:
+  - type: article
+    title: "Resolving the paradox between Jahn-Teller effect and Landau theory of phase transitions in octahedral d6 spin crossover materials"
+    authors:
+      - family-names: Yuan
+        given-names: Shuang
+        orcid: "https://orcid.org/0000-0002-3147-4263"
+      - family-names: Natt
+        given-names: Nadeem
+        orcid: "https://orcid.org/0000-0001-8827-8362"
+      - family-names: Powell
+        given-names: Benjamin J.
+        orcid: "https://orcid.org/0000-0002-5161-1317"
+    journal: "ChemRxiv"
+    year: 2026
+    doi: "10.26434/chemrxiv.15013343/v1"
+    url: "https://doi.org/10.26434/chemrxiv.15013343/v1"
